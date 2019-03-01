@@ -1,4 +1,4 @@
-![text](image4.png)
+![text](images/image4.png)
 
 
 Формула работы с людьми
