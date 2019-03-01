@@ -1,4 +1,4 @@
-![text](ПринципыМатериальнойКомпенсации/images/image4.png)
+![text](PrinciplesMaterialPayment/images/image4.png)
 
 
 Формула работы с людьми
