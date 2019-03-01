@@ -1,4 +1,4 @@
-![text](pp/images/image4.png)
+![text](ПринципыМатериальнойКомпенсации/images/image4.png)
 
 
 Формула работы с людьми
