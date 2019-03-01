@@ -1,6 +1,3 @@
-![text](PrinciplesMaterialPayment/images/image4.png)
-
-
 Формула работы с людьми
 
 # **Принципы материальной компенсации**
@@ -31,7 +28,7 @@
 
 *   смотреть, сколько задает вам вопросов ( Уточнение задачи - ок. Уточнение способа означает, что не готов выполнять сам.) и помечать, какие задачи делал сам, а какие нет;
 *   опрашивать людей, с которыми работает человек.
-*   оценка 360 для менеджера - рассылаются опросы подчиненным и коллегам на том же уровне. \
+*   оценка 360 для менеджера - рассылаются опросы подчиненным и коллегам на том же уровне. 
 
 
 
@@ -87,14 +84,10 @@
 *   Если есть менеджер неприятен всем подряд, но хорошо перформит, идите к начальству и узнавайте, что нам ценнее: обстановка в коллективе или прибыльность.
 
 **Мнение менеджера**
+![text](PrinciplesMaterialPayment/images/image4.png)
 
 
 
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/-1.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/-1.png "image_tooltip")
- \
 
 
 Что должно быть в отчете по сотруднику:
@@ -128,11 +121,7 @@
 Данные заносятся в таблицу и анализируются для принятия решения.
 
 
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/-2.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/-2.png "image_tooltip")
+![text](PrinciplesMaterialPayment/images/image3.png)
 
 
 
@@ -148,10 +137,4 @@
 *   Если человек с высокой зарплатой оказался внизу — недорабатывает.
 *   Все остальные – работают нормально
 
-    
-
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/-3.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/-3.png "image_tooltip")
- \
+![text](PrinciplesMaterialPayment/images/image5.png)
